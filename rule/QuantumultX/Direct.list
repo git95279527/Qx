@@ -12412,6 +12412,7 @@ HOST-SUFFIX,api-m.com,DIRECT
 HOST-SUFFIX,api-vod-qcloud.com,DIRECT
 HOST-SUFFIX,api.anythinktech.com,DIRECT
 HOST-SUFFIX,api.crisp.chat,DIRECT
+HOST-SUFFIX,api.day.app,DIRECT
 HOST-SUFFIX,api.so,DIRECT
 HOST-SUFFIX,apiairasia.com,DIRECT
 HOST-SUFFIX,apiandroid.com,DIRECT
@@ -36642,6 +36643,7 @@ HOST-SUFFIX,fw-12365.com,DIRECT
 HOST-SUFFIX,fw365.online,DIRECT
 HOST-SUFFIX,fw4.co,DIRECT
 HOST-SUFFIX,fw4.me,DIRECT
+HOST-SUFFIX,fwa.lifesizecloud.com,DIRECT
 HOST-SUFFIX,fwbsjnakjabdname.com,DIRECT
 HOST-SUFFIX,fwcranes.com,DIRECT
 HOST-SUFFIX,fwcx315.com,DIRECT
@@ -39188,6 +39190,7 @@ HOST-SUFFIX,global-leader.com,DIRECT
 HOST-SUFFIX,global-otc.com,DIRECT
 HOST-SUFFIX,global-scsl.com,DIRECT
 HOST-SUFFIX,global-tio2.com,DIRECT
+HOST-SUFFIX,global.turn.twilio.com,DIRECT
 HOST-SUFFIX,global56.com,DIRECT
 HOST-SUFFIX,globalaccentchinese.com,DIRECT
 HOST-SUFFIX,globalauthorid.com,DIRECT
@@ -51044,6 +51047,7 @@ HOST-SUFFIX,ifatrabbit.com,DIRECT
 HOST-SUFFIX,ifaxin.com,DIRECT
 HOST-SUFFIX,ifaxin.org,DIRECT
 HOST-SUFFIX,ifconfig.cc,DIRECT
+HOST-SUFFIX,ifconfig.co,DIRECT
 HOST-SUFFIX,ifcresidence.com,DIRECT
 HOST-SUFFIX,ifdian.net,DIRECT
 HOST-SUFFIX,ifeart.ltd,DIRECT
@@ -74210,6 +74214,7 @@ HOST-SUFFIX,poration-vac-tech.com,DIRECT
 HOST-SUFFIX,porlockz.com,DIRECT
 HOST-SUFFIX,port-m.com,DIRECT
 HOST-SUFFIX,portalcdn.cdnetworks.com,DIRECT
+HOST-SUFFIX,portcheck.transmissionbt.com,DIRECT
 HOST-SUFFIX,porthebei.com,DIRECT
 HOST-SUFFIX,portjs.com,DIRECT
 HOST-SUFFIX,portjs.net,DIRECT
@@ -85957,6 +85962,14 @@ HOST-SUFFIX,stuhui.com,DIRECT
 HOST-SUFFIX,stulip.org,DIRECT
 HOST-SUFFIX,stuliving.com,DIRECT
 HOST-SUFFIX,stuln.com,DIRECT
+HOST-SUFFIX,stun.freeswitch.org,DIRECT
+HOST-SUFFIX,stun.isp.net.au,DIRECT
+HOST-SUFFIX,stun.nextcloud.com,DIRECT
+HOST-SUFFIX,stun.radiojar.com,DIRECT
+HOST-SUFFIX,stun.sipnet.com,DIRECT
+HOST-SUFFIX,stun.sonetel.com,DIRECT
+HOST-SUFFIX,stun.voip.blackberry.com,DIRECT
+HOST-SUFFIX,stun.voipgate.com,DIRECT
 HOST-SUFFIX,stunnel.vip,DIRECT
 HOST-SUFFIX,stupid77.com,DIRECT
 HOST-SUFFIX,stupidet.com,DIRECT
@@ -91938,6 +91951,7 @@ HOST-SUFFIX,turingdi.com,DIRECT
 HOST-SUFFIX,turingfraud.net,DIRECT
 HOST-SUFFIX,turinggear.com,DIRECT
 HOST-SUFFIX,turingtopia.com,DIRECT
+HOST-SUFFIX,turn.cloudflare.com,DIRECT
 HOST-SUFFIX,turnitin.org.in,DIRECT
 HOST-SUFFIX,turnitinuk.net,DIRECT
 HOST-SUFFIX,turtle-sir.com,DIRECT
