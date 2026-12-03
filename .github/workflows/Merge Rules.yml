@@ -79,7 +79,7 @@ jobs:
         sed -i 's/,Apple/,DIRECT/g' Apple.list
         sed -i 's/,Microsoft/,DIRECT/g' Microsoft.list
         sed -i 's/,ChinaMaxNoIP/,DIRECT/g' ChinaMaxNoIP.list
-        sed -i 's/,Advertising/,REJECT/g' Advertising.list
+        sed -i 's/,AdvertisingLite/,REJECT/g' Advertising.list
         sed -i 's/,reject/,REJECT/g' AWAvenue-Ads-Rule-QuantumultX.list
 
         cat MyDirect.list Apple.list Microsoft.list ChinaMaxNoIP.list | sort -u > Direct.list
