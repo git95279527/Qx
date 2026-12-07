@@ -1344,6 +1344,7 @@
 .alibabacloud.com.my
 .alibabacloud.com.sg
 .alibabacloud.com.tw
+.alibabacloudsso.com
 .alicloud.com
 .alienware.ae
 .alienware.at
@@ -4771,6 +4772,9 @@
 .bybit.biz
 .bybit.cloud
 .bybit.com
+.bybit.eu
+.bybit.kz
+.bybit.org
 .bybitglobal.com
 .bycbe.com
 .bycsi.com
@@ -8788,7 +8792,9 @@
 .fetlife.com
 .ff.im
 .ffacebook.com
+.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 .ffddff.com
+.ffe390afd658c19dcbf707e0597b846d.de
 .fffdm.com
 .fffucked.com
 .fflick.com
@@ -17515,6 +17521,7 @@
 .open.firstory.me
 .openai.com
 .openai.org
+.openaimerge.com
 .openamt.com
 .openapiplatform.com
 .openapiservice.com
@@ -18000,6 +18007,7 @@
 .paywb.com
 .paywb.ru
 .payypal.com
+.payzonaecom.com
 .pbabes.com
 .pbjar1205.pro
 .pbs.org
@@ -19162,6 +19170,7 @@
 .qcomgeo2.com
 .qctconnect.com
 .qdiehzz7.me
+.qgcmz.com
 .qgirl.com.tw
 .qi-gong.me
 .qianbai.tw
@@ -20219,6 +20228,7 @@
 .search.aol.com
 .search.com
 .search.xxx
+.searchgpt.com
 .searchlightpictures.com
 .searx.me
 .seasidestory.tokyo
@@ -23681,6 +23691,7 @@
 .viber.co
 .viber.com
 .viber.me
+.vibes.ai
 .victimsofcommunism.org
 .vid.me
 .vidble.com
@@ -24372,6 +24383,7 @@
 .waccas.com
 .wadax.ne.jp
 .waffle1999.com
+.waifulabs.com
 .waildberies.ru
 .wainao.me
 .waisongcha.com
@@ -24976,6 +24988,7 @@
 .wsjplus.com
 .wsjshop.com
 .wsjwine.com
+.wsot2022.com
 .wtfpass.com
 .wtfpeople.com
 .wtmobile.com
@@ -25352,6 +25365,7 @@
 .xn--ruq8a011kt6y.xn--hxt814e
 .xn--sgt856gbjl.cc
 .xn--sjqr38j.com
+.xn--tiq30f9x7a5ym3tz.com
 .xn--tkry91n.com
 .xn--u2u927b.com
 .xn--ubt498knmf.com
@@ -25925,6 +25939,7 @@
 .yb-payment.ru
 .yccdn.ru
 .yclients.com
+.yclients.ru
 .ycombinator.com
 .ydb.tech
 .ydn.com.tw
@@ -26571,7 +26586,6 @@
 .apkmirror.disqus.com
 .apl-hamivideo.cdn.hinet.net
 .apple-tv-plus-press.apple.com
-.apple.com.akadns.net
 .appleworldwidedeveloper.hb-api.omtrdc.net
 .appleworldwidedeveloper.sc.omtrdc.net
 .appsgenaiserver-pa.clients.google.com
@@ -26623,7 +26637,6 @@
 .cloudaicompanion.googleapis.com
 .cloudcode-pa.googleapis.com
 .cloudsync-prod.s3.amazonaws.com
-.configuration-lb.ls-apple.com.akadns.net
 .copilot-proxy.githubusercontent.com
 .copilot-telemetry-service.githubusercontent.com
 .copilot-telemetry.githubusercontent.com
@@ -26936,7 +26949,6 @@
 .pubg1.battleye.com
 .public-us-pingsx.api.clonoth.com
 .publicca.googleapis.com
-.push-apple.com.akadns.net
 .pvr-hamivideo.cdn.hinet.net
 .q676790b.pmhcjk.com
 .qualcomm.sc.omtrdc.net
@@ -27289,7 +27301,6 @@
 .wwis-dubc1-vip97.adobe.com
 .wwis-dubc1-vip98.adobe.com
 .wwis-dubc1-vip99.adobe.com
-.www-cdn.icloud.com.akadns.net
 .www.microsoft.com
 .www.quora.com.cdn.cloudflare.net
 .xtls.github.io
