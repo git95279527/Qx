@@ -31,6 +31,7 @@ DOMAIN,ad.iot.360.cn,REJECT
 DOMAIN,ad.jia.360.cn,REJECT
 DOMAIN,ad.life.360.cn,REJECT
 DOMAIN,ad.maoyan.com,REJECT
+DOMAIN,ad.nbxskeji.com,REJECT
 DOMAIN,ad.partner.gifshow.com,REJECT
 DOMAIN,ad.player.baidu.com,REJECT
 DOMAIN,ad.qingting.fm,REJECT
@@ -293,10 +294,12 @@ DOMAIN,business-api.tiktok.com,REJECT
 DOMAIN,c.bidtoolads.com,REJECT
 DOMAIN,c.etoolads.cn,REJECT
 DOMAIN,c.evidon.com,REJECT
+DOMAIN,c.gdt.qq.com,REJECT
 DOMAIN,c.gj.qq.com,REJECT
 DOMAIN,c.kuaiduizuoye.com,REJECT
 DOMAIN,c.sayhi.360.cn,REJECT
 DOMAIN,c2.gdt.qq.com,REJECT
+DOMAIN,c3.gdt.qq.com,REJECT
 DOMAIN,canvas-cdn.gdt.qq.com,REJECT
 DOMAIN,catalog.fjwhcbsh.com,REJECT
 DOMAIN,cbjs.baidu.com,REJECT
@@ -695,6 +698,7 @@ DOMAIN,qzs.gdtimg.com,REJECT
 DOMAIN,recmd-cmp.hismarttv.com,REJECT
 DOMAIN,recommend-drcn.hms.dbankcloud.cn,REJECT
 DOMAIN,report.dxunion.cn,REJECT
+DOMAIN,report.shunchangzhixing.com,REJECT
 DOMAIN,report.tencentmusic.com,REJECT
 DOMAIN,report.tv.kohesport.qq.com,REJECT
 DOMAIN,res.hubcloud.com.cn,REJECT
@@ -726,6 +730,7 @@ DOMAIN,samsungads.com,REJECT
 DOMAIN,saxysec.com,REJECT
 DOMAIN,scs.openspeech.cn,REJECT
 DOMAIN,sdk-ab-config.qquanquan.com,REJECT
+DOMAIN,sdk-adx.shanghailingye.cn,REJECT
 DOMAIN,sdk-cache.video.ptqy.gitv.tv,REJECT
 DOMAIN,sdk-track.66mobi.com,REJECT
 DOMAIN,sdk.1rtb.net,REJECT
@@ -749,6 +754,7 @@ DOMAIN,sdkconfig.ad.intl.xiaomi.com,REJECT
 DOMAIN,sdkconfig.ad.xiaomi.com,REJECT
 DOMAIN,sdkconfig.play.aiseet.atianqi.com,REJECT
 DOMAIN,sdkconfig.video.qq.com,REJECT
+DOMAIN,sdkg.fancyapi.com,REJECT
 DOMAIN,sdklog.zhangyuyidong.cn,REJECT
 DOMAIN,sdkoptedge.chinanetcenter.com,REJECT
 DOMAIN,sdkreport.e.qq.com,REJECT
@@ -766,6 +772,7 @@ DOMAIN,service.changhong.upgrade2.huan.tv,REJECT
 DOMAIN,service.vmos.cn,REJECT
 DOMAIN,sf16-static.i18n-pglstatp.com,REJECT
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com,REJECT
+DOMAIN,sf6-fe-tos.pglstatp-toutiao.com,REJECT
 DOMAIN,shihuo-new.log.shihuocdn.cn,REJECT
 DOMAIN,shihuo.log.shihuocdn.cn,REJECT
 DOMAIN,shouji.sogou.com,REJECT
@@ -786,6 +793,7 @@ DOMAIN,stat.dongqiudi.com,REJECT
 DOMAIN,stat.y.qq.com,REJECT
 DOMAIN,static-s.iqiyi.com,REJECT
 DOMAIN,static.ads-twitter.com,REJECT
+DOMAIN,static.fancyapi.com,REJECT
 DOMAIN,statichf.shihuocdn.cn,REJECT
 DOMAIN,statics.woozooo.com,REJECT
 DOMAIN,stats.wp.com,REJECT
@@ -826,6 +834,7 @@ DOMAIN,tj.b.qq.com,REJECT
 DOMAIN,tj.video.qq.com,REJECT
 DOMAIN,tk.anythinktech.com,REJECT
 DOMAIN,tk.statisticslinks.com,REJECT
+DOMAIN,tm.sigmob.cn,REJECT
 DOMAIN,tmead.y.qq.com,REJECT
 DOMAIN,tmeadcomm.y.qq.com,REJECT
 DOMAIN,tmfmazu-wangka.m.qq.com,REJECT
@@ -862,6 +871,7 @@ DOMAIN,tracker.gitee.com,REJECT
 DOMAIN,tracking-adnet.vivo.com.cn,REJECT
 DOMAIN,tracking.miui.com,REJECT
 DOMAIN,tracking.rus.miui.com,REJECT
+DOMAIN,tstatic.66mobi.com,REJECT
 DOMAIN,tuiguang.meitu.com,REJECT
 DOMAIN,tvapp.hpplay.cn,REJECT
 DOMAIN,tvuser-ch.cedock.com,REJECT
@@ -877,6 +887,7 @@ DOMAIN,udcm.yahoo.com,REJECT
 DOMAIN,uedas.qidian.com,REJECT
 DOMAIN,uhabo.com,REJECT
 DOMAIN,ulog-sdk.gifshow.com,REJECT
+DOMAIN,ulog-sdk.ksapisrv.com,REJECT
 DOMAIN,ulogjs.gifshow.com,REJECT
 DOMAIN,ulogs.umeng.com,REJECT
 DOMAIN,ulogs.umengcloud.com,REJECT
@@ -885,6 +896,7 @@ DOMAIN,umengjmacs.m.taobao.com,REJECT
 DOMAIN,umini.shujupie.com,REJECT
 DOMAIN,union-mlog.bigda.com,REJECT
 DOMAIN,union-record.oss-cn-zhangjiakou.aliyuncs.com,REJECT
+DOMAIN,union.eff.qq.com,REJECT
 DOMAIN,unityads.unity3d.com,REJECT
 DOMAIN,upc.zztfly.com,REJECT
 DOMAIN,update.avlyun.sec.miui.com,REJECT
@@ -898,6 +910,7 @@ DOMAIN,utoken.umeng.com,REJECT
 DOMAIN,v.110route.cn,REJECT
 DOMAIN,v.adintl.cn,REJECT
 DOMAIN,v.adx.hubcloud.com.cn,REJECT
+DOMAIN,v.gdt.qq.com,REJECT
 DOMAIN,v1-ad.video.yximgs.com,REJECT
 DOMAIN,v2-ad.video.yximgs.com,REJECT
 DOMAIN,v2-api-channel-launcher.hismarttv.com,REJECT
@@ -906,6 +919,7 @@ DOMAIN,v2.reachmax.cn,REJECT
 DOMAIN,v2mi.gdt.qq.com,REJECT
 DOMAIN,v3-ad.video.yximgs.com,REJECT
 DOMAIN,v3.gdt.qq.com,REJECT
+DOMAIN,v3mi.gdt.qq.com,REJECT
 DOMAIN,vd6.l.qq.com,REJECT
 DOMAIN,vi.l.qq.com,REJECT
 DOMAIN,video-ad.sm.cn,REJECT
@@ -977,6 +991,8 @@ DOMAIN-SUFFIX,adintl.cn,REJECT
 DOMAIN-SUFFIX,adsmoloco.com,REJECT
 DOMAIN-SUFFIX,adx.adwangmai.com,REJECT
 DOMAIN-SUFFIX,data.hicloud.com,REJECT
+DOMAIN-SUFFIX,fancyapi.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,ubixioe.com,REJECT
 DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
 DOMAIN-SUFFIX,vlion.cn,REJECT
